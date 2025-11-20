@@ -1,0 +1,83 @@
+.App {
+  text-align: center;
+  margin-top: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* Question Options */
+ul {
+  list-style-type: none;
+  padding: 0;
+  width: 60%;
+  margin: 0 auto;
+}
+
+li {
+  margin: 12px 0;
+  padding: 14px 18px;
+  cursor: pointer;
+  background: #f7f7f7;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+/* Left side check circle */
+li::before {
+  content: "○"; /* empty circle */
+  margin-right: 12px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #777;
+  transition: 0.2s ease-in-out;
+}
+
+li:hover {
+  background-color: #eaeaea;
+  transform: scale(1.01);
+}
+
+/* Selected Option Style */
+.selected {
+  background-color: #d2f1ff;
+  border: 2px solid #29a1ff;
+}
+
+/* Selected tick circle */
+.selected::before {
+  content: "✔";
+  color: #0088ff;
+}
+
+/* Next / Submit Button */
+.button {
+  background-color: #0dbc72;
+  border-radius: 25px;
+  width: 200px;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  margin-top: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background-color: #0aa461;
+  transform: scale(1.04);
+}
+
+.button-disable {
+  background-color: grey;
+  border-radius: 25px;
+  width: 200px;
+  padding: 12px;
+  font-size: 18px;
+  color: white;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
